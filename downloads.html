@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Downloads – Ayrshire Better Trades Together Network</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    <h1>Downloads</h1>
+    <p class="tagline">Flyers, PDFs & Member Resources</p>
+  </div>
+
+  <nav>
+    <a href="index.html">About</a>
+    <a href="events.html">Events</a>
+    <a href="news.html">News</a>
+    <a href="downloads.html" class="active">Downloads</a>
+  </nav>
+</header>
+
+<main>
+
+  <section>
+    <h2>Available Downloads</h2>
+
+    <div class="download-grid">
+
+      <div class="download-card fade-in">
+        <img src="next-meet.png" alt="Next Meet-Up">
+        <h3>Next Meet-Up</h3>
+        <a class="download-btn" href="next_meet.pdf" download>
+          <i class="fa-solid fa-file-pdf"></i> Download PDF
+        </a>
+      </div>
+
+      <div class="download-card fade-in">
+        <img src="network.png" alt="Network Overview">
+        <h3>Network Overview</h3>
+        <a class="download-btn" href="network.pdf" download>
+          <i class="fa-solid fa-file-pdf"></i> Download PDF
+        </a>
+      </div>
+
+      <div class="download-card fade-in">
+        <img src="challenges.png" alt="Challenges">
+        <h3>Challenges</h3>
+        <a class="download-btn" href="challenges.pdf" download>
+          <i class="fa-solid fa-file-pdf"></i> Download PDF
+        </a>
+      </div>
+
+      <div class="download-card fade-in">
+        <img src="benefits.png" alt="Benefits">
+        <h3>Benefits</h3>
+        <a class="download-btn" href="benefits.pdf" download>
+          <i class="fa-solid fa-file-pdf"></i> Download PDF
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section>
+    <h2>Upload Your Own Flyers</h2>
+
+    <p>You can upload images or PDFs here.  
+       (Requires backend server support — ready when you need it.)</p>
+
+    <form class="upload-box" action="/upload" method="post" enctype="multipart/form-data">
+      <label>Select a file:</label>
+      <input type="file" name="file" accept=".png,.jpg,.jpeg,.pdf">
+      <button type="submit"><i class="fa-solid fa-cloud-arrow-up"></i> Upload</button>
+    </form>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Ayrshire Better Trades Together Network</p>
+</footer>
+
+</body>
+</html>
